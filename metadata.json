@@ -1,0 +1,5 @@
+{
+  "name": "BarberControl",
+  "description": "An elegant and modern appointment scheduling application for a barbershop. Users can view services, see the team, and book an appointment for a specific time and date.",
+  "requestFramePermissions": []
+}
